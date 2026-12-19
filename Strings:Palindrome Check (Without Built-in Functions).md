@@ -1,4 +1,6 @@
 # Strings-Palindrome Check in Python (Without Built-in Functions)
+Name: S Kamalika  
+Reg No: 26011027
 
 ## 🎯 Aim
 To write a Python program to check whether the string `"google"` is a **palindrome** or not, without using built-in palindrome checking functions.
@@ -13,8 +15,21 @@ To write a Python program to check whether the string `"google"` is a **palindro
 
 ## 🧾 Program
 
-Add code here
+```
+text = "google"
+reversed_text = text[::-1]
+
+if text == reversed_text:
+    print(text, "is a palindrome.")
+else:
+    print(text, "is not a palindrome.")
+```
 
 ## Output
 
+```
+google is not a palindrome.
+```
+
 ## Result
+The program reverses `"google"` using string slicing `[::-1]` and verifies that it is not a palindrome.
